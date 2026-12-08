@@ -2,9 +2,9 @@
 
 # Anime Vanguards Macro, Auto-Portal & Unit Trait Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD ANIME VANGUARDS MACRO, AUTO-PORTAL & UNIT TRAIT SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-togo.com/r/anime-vanguards-script)
+### [**⬇ DOWNLOAD ANIME VANGUARDS MACRO, AUTO-PORTAL & UNIT TRAIT SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://evolvemarketinggroup.com/r/anime-vanguards-script)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-togo.com/r/anime-vanguards-script)](https://apriloil-togo.com/r/anime-vanguards-script)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://evolvemarketinggroup.com/r/anime-vanguards-script)](https://evolvemarketinggroup.com/r/anime-vanguards-script)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Anime Vanguards Macro, Auto-Portal & Unit Trait Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://apriloil-togo.com/r/anime-vanguards-script**](https://apriloil-togo.com/r/anime-vanguards-script)
+- **Direct Download & Setup Portal:** [**https://evolvemarketinggroup.com/r/anime-vanguards-script**](https://evolvemarketinggroup.com/r/anime-vanguards-script)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
