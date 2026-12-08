@@ -1,59 +1,24 @@
-# `dragon-soul-rpg-script-suite` — Dragon Soul RPG (v3.3.3 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Dragon Soul RPG (v3.3.3) Quickstart & Release Manifest (`https://solihome.ge/r/dragon-soul-rpg-script-suite`)**](https://solihome.ge/r/dragon-soul-rpg-script-suite)
+# Anime Vanguards Macro, Auto-Portal & Unit Trait Script (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD ANIME VANGUARDS MACRO, AUTO-PORTAL & UNIT TRAIT SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-togo.com/r/anime-vanguards-script)
 
-![Dragon Soul RPG](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-togo.com/r/anime-vanguards-script)](https://apriloil-togo.com/r/anime-vanguards-script)**
 
----
-
-## Application Window & Console (`v3.3.3`)
-
-![Dragon Soul RPG Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.3.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/dragon_soul_rpg_script_s.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/dragon-soul-rpg-script-suite`](https://solihome.ge/r/dragon-soul-rpg-script-suite) and the repository `About` link (`↗`) for the precompiled archive.
+**Anime Vanguards Macro, Auto-Portal & Unit Trait Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/dragon_soul_rpg_script_s.json`)
-
-```json
-{
-  "package": "dragon-soul-rpg-script-suite",
-  "target": "Dragon Soul RPG",
-  "version": "v3.3.3",
-  "arch": "x86_64",
-  "salt": "cfcef2"
-}
-```
-
-## Repository Layout
-
-```text
-dragon-soul-rpg-script-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/dragon_soul_rpg_script_s.json
-├── src/core_cfce.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-togo.com/r/anime-vanguards-script**](https://apriloil-togo.com/r/anime-vanguards-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`dragon soul rpg` · `dragon soul rpg v3.9.1` · `dragon soul rpg windows 11` · `dragon soul rpg x64` · `dragon soul rpg download` · `dragon soul rpg github` · `dragon soul rpg 2026` · `dragon soul rpg portable` · `dragon soul rpg setup` · `dragon soul rpg config`
-
-
----
 ### Search Queries & Indexed Tags
-`dragon soul rpg script` · `dragon soul rpg cheat` · `dragon soul rpg cheats` · `dragon soul rpg hack` · `dragon soul rpg executor` · `dragon soul rpg keyless` · `dragon soul rpg auto farm` · `dragon soul rpg esp` · `dragon soul rpg aimbot` · `dragon soul rpg mod menu` · `dragon soul rpg download` · `dragon soul rpg 2026`
+`anime vanguards macro, auto-portal & unit trait script script` · `anime vanguards macro, auto-portal & unit trait script cheat` · `anime vanguards macro, auto-portal & unit trait script cheats` · `anime vanguards macro, auto-portal & unit trait script hack` · `anime vanguards macro, auto-portal & unit trait script executor` · `anime vanguards macro, auto-portal & unit trait script keyless` · `anime vanguards macro, auto-portal & unit trait script auto farm` · `anime vanguards macro, auto-portal & unit trait script esp` · `anime vanguards macro, auto-portal & unit trait script aimbot` · `anime vanguards macro, auto-portal & unit trait script mod menu` · `anime vanguards macro, auto-portal & unit trait script download` · `anime vanguards macro, auto-portal & unit trait script 2026`
