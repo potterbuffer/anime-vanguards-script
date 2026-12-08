@@ -1,4 +1,7 @@
-# Dragon Soul RPG (v3.3.3) — Official Windows 10/11 (x64) Release Notes
+# Dragon Soul RPG — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `dragon-soul-rpg-script-suite-v3.3.3-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD DRAGON SOUL RPG (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/dragon-soul-rpg-script-suite)
+
+- **Official Download Portal:** [**https://solihome.ge/r/dragon-soul-rpg-script-suite**](https://solihome.ge/r/dragon-soul-rpg-script-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** dragon soul rpg script, dragon soul rpg cheat, dragon soul rpg cheats, dragon soul rpg hack, dragon soul rpg executor, dragon soul rpg keyless, dragon soul rpg auto farm, dragon soul rpg esp, dragon soul rpg aimbot, dragon soul rpg mod menu, dragon soul rpg download, dragon soul rpg 2026
